@@ -127,8 +127,7 @@ Regenerate the tables with `python gen.py <path to droidshock3 checkout> source/
 - **Screen off.** The shortcut uses the `lbl` (backlight) service and falls back to
   `appletSetLcdBacklightOffEnabled`. The log says which one was used. If the app ever
   crashes with the screen off, press the power button twice (sleep, then wake) to get it back.
-- **Safe Mode.** It may still reject an emulated pad. The reference project reports
-  working with a PS3, but not specifically in Safe Mode.
+- **Safe Mode.** Tests in Safe Mode worked. Model CECHE01 used.
 - **Sleep / power.** The Switch turns USB-C off when it sleeps. The app requests no
   auto-sleep, and the screen-off shortcut does not sleep. The PS3 supplies only 100 mA before configuration, which does
   not matter because the Switch runs on its battery.
