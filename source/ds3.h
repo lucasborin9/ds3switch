@@ -23,7 +23,9 @@
 #define DS3_RT_OUTPUT  2
 #define DS3_RT_FEATURE 3
 
-/* ---- Button bit positions in the 24-bit bitfield --------------------------- */
+/* ---- Button bit positions in the 24-bit bitfield ---------------------------
+ * Button mapping and bit layout from droidshock3 (protocol/lib/src/inputs.dart,
+ * protocol/lib/src/reports/input_report.dart) by GuillaumeMCK, MIT. */
 enum {
     DS3_BTN_SELECT = 0, DS3_BTN_L3, DS3_BTN_R3, DS3_BTN_START,
     DS3_BTN_UP, DS3_BTN_RIGHT, DS3_BTN_DOWN, DS3_BTN_LEFT,

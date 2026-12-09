@@ -39,6 +39,8 @@
 
 /* =========================================================================
  * Input mapping (Switch -> DS3). Edit here.
+ * DS3 button definitions (DS3_BTN_*) come from droidshock3 by GuillaumeMCK
+ * (MIT), see ds3.h.
  * ========================================================================= */
 typedef struct { u64 npad; int ds3_bit; } ButtonMap;
 

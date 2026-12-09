@@ -137,8 +137,11 @@ Regenerate the tables with `python gen.py <path to droidshock3 checkout> source/
 
 ## Credits
 
-- Protocol, report descriptor and EEPROM contents: **[GuillaumeMCK/droidshock3](https://github.com/GuillaumeMCK/droidshock3)**
-  (MIT, © MUCWICKI Guillaume). This project ports its `ffsds3` and `protocol` packages to C.
+- **[GuillaumeMCK/droidshock3](https://github.com/GuillaumeMCK/droidshock3)** by MUCWICKI Guillaume
+  (MIT). This project would not exist without it. Everything DualShock 3-specific comes
+  from droidshock3: the button mapping and bit layout, the input report format, the HID
+  report descriptor, the feature reports and the EEPROM contents. This project ports its
+  `ffsds3` and `protocol` packages to C.
 - `usb:ds` usage pattern from libnx's `usb_comms.c` ([switchbrew/libnx](https://github.com/switchbrew/libnx)).
 
 License: MIT, see [LICENSE](LICENSE).
