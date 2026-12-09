@@ -1,0 +1,15 @@
+# Planning / context notes (not part of the software)
+SPEC.md
+*.local.md
+.claude/
+CLAUDE.md
+
+# Build output
+build/
+*.nro
+*.nacp
+*.elf
+*.map
+*.lst
+test_host
+test_host.exe
